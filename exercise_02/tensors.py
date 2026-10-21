@@ -17,7 +17,10 @@ import torch
 #
 # Hint: torch.randn() creates a tensor with random values from a
 # normal distribution. Pass the dimensions as arguments.
-
+a = torch.randn(2, 3, 224, 244)
+print("Shape:", a.Shape)
+print("Datetype:", a.dtype)
+print("Device:", a.device)
 
 # ===========================================================================
 # Task 2: Device Transfer
