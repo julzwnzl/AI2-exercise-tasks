@@ -73,7 +73,7 @@ def objective(trial, base_config):
     #           Choose from [16, 32, 64].
     #           Categorical because batch size must be a specific value,
     #           not a continuous range.
-    batch_size = trial.suggest_categorical("batch_Size", [16, 32, 64])
+    batch_size = trial.suggest_categorical("batch_size", [16, 32, 64])
     #   Step 4: Update the config dict with the suggested values:
     #           config["training"]["learning_rate"] = lr
     #           ... and so on for dropout and batch_size.
