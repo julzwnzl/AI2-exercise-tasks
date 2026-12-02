@@ -14,7 +14,7 @@ data:
   root_dir: "data/plantwild"
   image_size: 128
   batch_size: 32               # overridden by Optuna
-  num_workers: 4
+  num_workers: 2
   augmentation: true
 
 # --- Model ---

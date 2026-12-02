@@ -83,9 +83,7 @@ def objective(trial, base_config):
     # TODO: Call train_and_evaluate(config) and return the result.
     #       This trains the model with the suggested hyperparameters
     #       and returns the best validation accuracy.
-    training_results = train_and_evaluate(config)
-    
-    val_accuracy = training_results["val_accuracy"]  # TODO: Replace "None" with the actual call to train_and_evaluate(config)
+    val_accuracy = train_and_evaluate(config)  # TODO: Replace "None" with the actual call to train_and_evaluate(config)
 
     return val_accuracy
 

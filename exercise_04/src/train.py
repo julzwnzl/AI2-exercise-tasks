@@ -187,7 +187,7 @@ def train_and_evaluate(config):
             save_checkpoint(model, optimizer, epoch, best_val_acc, checkpoint_path,
                             model_name=config["model"]["name"])
             print(f"  Saved best checkpoint to {checkpoint_path}")
-
+    writer.close()
     return best_val_acc
 
 
