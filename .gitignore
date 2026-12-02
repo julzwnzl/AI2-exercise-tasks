@@ -20,3 +20,6 @@ saved/
 Thumbs.db
 ```
 exercise_04/outputs/logs/
+data/
+outputs/checkpoints/
+outputs/logs/
